@@ -8,17 +8,17 @@ redirect_from:
 ---
 
 
-Welcome to my page. 
+I’m a co-founder and engineering team lead at [Origami Robotics](https://www.origami-robotics.com/). Our team develops dexterous robot hands and systems that capture human manipulation for robot learning. My current work includes [EXOperation]({{ '/portfolio/exoperation/' | relative_url }}), [S1 data collection gloves]({{ '/portfolio/origami-s1/' | relative_url }}), and the [Flow robotic hand]({{ '/portfolio/origami-flow/' | relative_url }}).
 
-I'm a Co-founder & Engineer at Origami Robotics and a recent graduate from Johns Hopkins University's Laboratory for Computational Sensing and Robotics. My research interests span Robot Perception, Medical Robotics, Deep Reinforcement Learning, Robot Simulation, and Robot Foundation Models. I'm passionate about advancing robotic technologies and their applications in real-world scenarios. 
+Previously at Anyware Robotics, I held primary engineering responsibility for the sensor-based perception system on Pixmo, a robot for trailer unloading. My work covered standalone perception, conveyor workspace monitoring and the calibration that ties sensor measurements to the robot's frame.
 
-I am also a game dev, a soccer player, a cyclist, and a personal trainer. Let's make friends if you share a common hobby! Thanks for visiting!
+Outside work, I develop games, play soccer, cycle, and work as a personal trainer.
 
 Work Experiences
 ======
 <img align="right" width="50" height="50" src="images/origami_robotics_logo.jpg">
-Co-founder & Engineer | Origami Robotics
-:  Feb 2026 - Now.
+Co-founder & Team Lead | Origami Robotics
+:  Feb 2026 - Present.
 
 <img align="right" width="50" height="50" src="images/anyware_robotics_logo.png">
 Senior Software Engineer - Perception | Anyware Robotics

@@ -29,8 +29,12 @@ Dean's Honor List
 
 Work experience
 ======
-### Co-founder & Engineer | Origami Robotics
-Feb 2026 – Now
+### Co-founder & Team Lead | Origami Robotics
+Feb 2026 – Present
+
+- Lead engineering across [dexterous robot hands]({{ '/portfolio/origami-flow/' | relative_url }}), [wearable data capture]({{ '/portfolio/origami-s1/' | relative_url }}) and hardware integration for robot learning.
+- Contribute to hand development, hardware testing and the integration of wearable sensing with the robot hand.
+- Co-first author of [EXOperation: Teaching a Dexterous Robot Hand from Within](https://arxiv.org/abs/2612.02910).
 
 ### Sr. Robotics Software Engineer, Robotics Software Engineer — Perception | Anyware Robotics
 Fremont, CA · Aug 2024 – Feb 2026
