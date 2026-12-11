@@ -58,6 +58,10 @@ Dual B.S. CS & EE | Rensselaer Polytechnic Institute
 Research
 ======
 
+[EXOperation: Teaching a Dexterous Robot Hand from Within]({{ '/portfolio/exoperation/' | relative_url }})
+:  Origami Robotics
+:  [arXiv preprint](https://arxiv.org/abs/2612.02910), Dec 2026. Co-first author with Hughson Wong.
+
 Robot Control with Physics Simulator in Loop
 :  Johns Hopkins University
 :  Advisor: Prof.Russell Taylor
